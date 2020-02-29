@@ -1,6 +1,12 @@
-# 環境構築手順
+# MacOS環境構築手順
 
-## MacOS
+### 内容
+
+xcodeのインストール
+nodebrew(node.jsバージョン管理ツール)のインストール
+nodebrewを使ったnode.jsのインストール
+homebrew(Mac用パッケージマネージャ)のインストール
+homebrewを使ったMongoのインストール
 
 ### xcode
 
