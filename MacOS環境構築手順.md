@@ -2,11 +2,11 @@
 
 ### 内容
 
-xcodeのインストール
-nodebrew(node.jsバージョン管理ツール)のインストール
-nodebrewを使ったnode.jsのインストール
-homebrew(Mac用パッケージマネージャ)のインストール
-homebrewを使ったMongoのインストール
+xcodeのインストール  
+nodebrew(node.jsバージョン管理ツール)のインストール  
+nodebrewを使ったnode.jsのインストール  
+homebrew(Mac用パッケージマネージャ)のインストール  
+homebrewを使ったMongoのインストール  
 
 ### xcode
 
