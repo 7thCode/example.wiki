@@ -75,3 +75,40 @@ homebrew経由でMongoDBをインストール
 $ brew tap mongodb/brew
 $ brew install mongodb-community
 ```
+
+### express-generator
+
+##### 確認
+
+```bash
+$ npm install express-generator -g  
+$ express --version  
+ 4.16.1  
+```
+
+##### 作成
+作業ディレクトリに移動(作成)する。
+```bash
+$ express ex
+```
+
+##### ライブラリ
+作業ディレクトリ以下に新たなプロジェクト"ex"ディレクトリが作成される。
+npmでライブラリをインストール。
+```bash
+$ cd ex
+$ npm install
+```
+
+##### 起動
+サーバー起動
+```bash
+$ node bin/www
+```
+
+##### 確認
+ブラウザで 127.0.0.1:3000 にアクセスする。
+下の表示がでれば OK!
+
+使ってる好きなエディタでソースの確認。
+VSCodeで全然OK。
