@@ -78,6 +78,8 @@ $ brew install mongodb-community
 
 ### express-generator
 
+ウェブサーバの雛形を作ってくれる"express-generator"をインストールして、ウェブサーバを立ち上げる。
+
 ##### インストール
 
 ```bash
@@ -101,7 +103,7 @@ $ npm install
 ```
 
 ##### 起動
-サーバー起動
+ウェブサーバー起動
 ```bash
 $ node bin/www
 ```
