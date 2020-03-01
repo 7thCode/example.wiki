@@ -78,7 +78,7 @@ $ brew install mongodb-community
 
 ### express-generator
 
-##### 確認
+##### インストール
 
 ```bash
 $ npm install express-generator -g  
